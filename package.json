@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.0",
-    "autoprefixer": "^10.6.1",
+    "autoprefixer": "^10.7.0",
     "baseline-browser-mapping": "2.11.20",
     "chrome-launcher": "^1.2.1",
     "lighthouse": "^13.6.0",
